@@ -211,7 +211,7 @@ export function ProductForm({ product, categories }: ProductFormProps) {
           <Select
             label="Stock Status"
             value={stockStatus}
-            onChange={(e) => setStockStatus(e.target.value)}
+            onChange={(e) => setStockStatus(e.target.value as "in_stock" | "low_stock" | "out_of_stock")}
             options={[
               { value: "in_stock", label: "In Stock" },
               { value: "low_stock", label: "Low Stock" },
